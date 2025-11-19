@@ -1,0 +1,28 @@
+.container {
+  max-width: 60vw;
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.title {
+  font-size: 3rem;
+  font-family: "Courier New", Courier, monospace;
+}
+.card {
+  display: flex;
+  width: 25vw;
+  flex-direction: column;
+  background-color: #f9f9f9;
+  border-radius: 0.5rem;
+  padding: 2rem;
+  margin-top: 1rem;
+  border: solid 1px #e0e0e0;
+}
+@media (max-width: 768px) {
+  .card {
+    width: 80vw;
+  }
+}
